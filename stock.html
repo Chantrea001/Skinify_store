@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skinify - Stock</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell page-shell">
+      <div class="dashboard-layout">
+        <aside class="side-nav">
+          <div class="side-brand">
+            <p class="greeting">Store dashboard</p>
+            <h2 class="title small">Skinify</h2>
+          </div>
+          <nav class="side-nav-links">
+            <a href="admin.html" class="nav-item">🛠 Manage products</a>
+            <a href="stock.html" class="nav-item active">📦 Stock</a>
+            <a href="report.html" class="nav-item">📊 Sales report</a>
+            <a href="index.html" class="nav-item">🏠 Home</a>
+            <a href="all-products.html" class="nav-item">💄 Products</a>
+            <a href="skin-test.html" class="nav-item">✨ Skin Test</a>
+            <a href="favorites.html" class="nav-item">🕘 History</a>
+            <a href="cart.html" class="nav-item">🛒 Cart</a>
+            <a href="profile.html" class="nav-item">👤 Profile</a>
+          </nav>
+        </aside>
+
+        <div class="dashboard-main">
+          <header class="top-bar">
+            <div>
+              <p class="greeting">Admin</p>
+              <h1 class="title">Stock management</h1>
+            </div>
+            <a href="all-products.html" class="view-all">View store</a>
+          </header>
+
+          <main class="page-grid admin-grid">
+            <section class="checkout-form-card">
+              <h2>Add stock</h2>
+              <p id="stockError" class="auth-error" hidden></p>
+              <p id="stockSuccess" class="auth-success" hidden></p>
+              <form id="stockForm" class="checkout-form">
+                <label class="field-group">
+                  <span>Product</span>
+                  <select id="stockProductSelect" name="productId" required></select>
+                </label>
+                <label class="field-group">
+                  <span>Quantity to add</span>
+                  <input type="number" name="quantity" min="1" step="1" placeholder="10" required />
+                </label>
+                <button type="submit" class="promo-button">Add Stock</button>
+              </form>
+            </section>
+
+            <section class="checkout-summary-card">
+              <h2>Current stock levels</h2>
+              <div id="stockList" class="stock-list"></div>
+            </section>
+          </main>
+        </div>
+      </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="product.js"></script>
+    <script src="stock.js"></script>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skinify</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <section class="home-hero">
+        <div class="home-hero-copy">
+          <p class="greeting">Skinify</p>
+          <h1 class="title">Beauty care made simple</h1>
+          <p class="home-hero-text">
+            Discover skincare and cosmetics tailored for your daily routine.
+          </p>
+          <a href="skin-test.html" class="promo-button home-next-button"
+            >Next</a
+          >
+        </div>
+        <div class="home-hero-media">
+          <img
+            src="img/9269767f66de12d8ced1c00a121a02f6.jpg"
+            alt="Cosmetic product display"
+          />
+        </div>
+      </section>
+
+      <!-- Body Care 20% Promo Banner -->
+      <section class="home-content">
+        <div class="body-care-promo">
+          <div class="body-care-promo-copy">
+            <span class="promo-badge">Limited Time</span>
+            <h2>Body Care<br/>Sale 🧼</h2>
+            <p class="promo-discount-label">20% OFF all Body Care</p>
+            <a href="all-products.html?category=Body+Care" class="promo-button promo-cta-btn">Shop Now</a>
+          </div>
+          <div class="body-care-promo-media">
+            <img src="img/BodyCare/Body_Washes_HP_Desktop_Hero1920x1080_1920x_2x.webp" alt="Body Care Products" />
+          </div>
+        </div>
+
+        <!-- Featured Products -->
+        <div class="home-section-header">
+          <h2 class="home-section-title">Featured For You</h2>
+          <a href="all-products.html" class="home-see-all">See all →</a>
+        </div>
+        <div class="home-featured-grid" id="homeFeaturedGrid"></div>
+
+        <!-- Category Quick Access -->
+        <div class="home-section-header">
+          <h2 class="home-section-title">Shop by Category</h2>
+        </div>
+        <div class="home-categories-grid">
+          <a href="all-products.html?category=Body+Care" class="home-cat-card" style="--cat-bg:#FFE8FF">
+            <span class="home-cat-emoji">🧼</span>
+            <span class="home-cat-name">Body Care</span>
+            <span class="home-cat-badge">20% OFF</span>
+          </a>
+          <a href="all-products.html?category=Skin+Care" class="home-cat-card" style="--cat-bg:#E8F5FF">
+            <span class="home-cat-emoji">✨</span>
+            <span class="home-cat-name">Skin Care</span>
+          </a>
+          <a href="all-products.html?category=Sun+Care" class="home-cat-card" style="--cat-bg:#FFF8E0">
+            <span class="home-cat-emoji">☀️</span>
+            <span class="home-cat-name">Sun Care</span>
+          </a>
+          <a href="all-products.html?category=Lip+Care" class="home-cat-card" style="--cat-bg:#FFE8F2">
+            <span class="home-cat-emoji">💄</span>
+            <span class="home-cat-name">Lip Care</span>
+          </a>
+        </div>
+      </section>
+
+      
+    </div>
+
+    <script src="auth.js"></script>
+
+    <script src="product.js"></script>
+    <script src="shared-nav.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

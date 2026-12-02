@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skinify - Checkout</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell checkout-page">
+      <header class="top-bar checkout-header">
+        <div>
+          <p class="greeting">Checkout</p>
+          <h1 class="title">Enter delivery and payment details</h1>
+        </div>
+        <a href="index.html" class="view-all">Back home</a>
+      </header>
+
+      <main class="checkout-layout">
+        <section class="checkout-form-card">
+          <h2>Shipping and payment</h2>
+          <form id="checkoutForm" class="checkout-form">
+            <label class="field-group">
+              <span>Name</span>
+              <input
+                type="text"
+                name="name"
+                required
+                placeholder="Your full name"
+              />
+            </label>
+            <label class="field-group">
+              <span>Phone Number</span>
+              <input
+                type="tel"
+                name="phone"
+                required
+                placeholder="+1 555 000 0000"
+              />
+            </label>
+            <label class="field-group">
+              <span>Address</span>
+              <textarea
+                name="address"
+                rows="4"
+                required
+                placeholder="Street, city, and country"
+              ></textarea>
+            </label>
+            <label class="field-group">
+              <span>Payment Method</span>
+              <select name="paymentMethod" required>
+                <option value="">Select a payment method</option>
+                <option value="Card">Card</option>
+                <option value="Cash on Delivery">Cash on Delivery</option>
+                <option value="Mobile Wallet">Mobile Wallet</option>
+              </select>
+            </label>
+            <button type="submit" class="promo-button checkout-submit">
+              Place Order
+            </button>
+          </form>
+        </section>
+
+        <aside class="checkout-summary-card">
+          <h2>Order summary</h2>
+          <div id="checkoutItems" class="checkout-items"></div>
+          <div class="bill-row">
+            <span>Subtotal</span>
+            <strong id="checkoutSubtotal">$0.00</strong>
+          </div>
+          <div class="bill-row bill-discount-row" id="checkoutDiscountRow" style="display:none">
+            <span>🏷️ Body Care Discount (20%)</span>
+            <strong id="checkoutDiscount" class="discount-amount">-$0.00</strong>
+          </div>
+          <div class="bill-row">
+            <span>Tax (8%)</span>
+            <strong id="checkoutTax">$0.00</strong>
+          </div>
+          <div class="bill-row total-row">
+            <span>Total</span>
+            <strong id="checkoutTotal">$0.00</strong>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script src="auth.js"></script>
+
+    <script src="product.js"></script>
+    <script src="shared-nav.js"></script>
+    <script src="checkout.js"></script>
+  </body>
+</html>

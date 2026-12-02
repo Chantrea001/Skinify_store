@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skinify - Admin</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell page-shell">
+      <div class="dashboard-layout">
+        <aside class="side-nav">
+          <div class="side-brand">
+            <p class="greeting">Store dashboard</p>
+            <h2 class="title small">Skinify</h2>
+          </div>
+          <nav class="side-nav-links">
+            <a href="admin.html" class="nav-item active">🛠 Manage products</a>
+            <a href="report.html" class="nav-item">📊 Sales report</a>
+            <a href="index.html" class="nav-item">🏠 Home</a>
+            <a href="all-products.html" class="nav-item">💄 Products</a>
+            <a href="skin-test.html" class="nav-item">✨ Skin Test</a>
+            <a href="favorites.html" class="nav-item">🕘 History</a>
+            <a href="cart.html" class="nav-item">🛒 Cart</a>
+            <a href="profile.html" class="nav-item">👤 Profile</a>
+          </nav>
+        </aside>
+
+        <div class="dashboard-main">
+          <header class="top-bar">
+            <div>
+              <p class="greeting">Admin</p>
+              <h1 class="title">Manage products</h1>
+            </div>
+            <a href="all-products.html" class="view-all">View store</a>
+          </header>
+
+          <main class="page-grid admin-grid">
+            <section class="checkout-form-card">
+              <h2>Add a new category</h2>
+              <p id="categoryError" class="auth-error" hidden></p>
+              <p id="categorySuccess" class="auth-success" hidden></p>
+              <form id="adminCategoryForm" class="checkout-form">
+                <label class="field-group">
+                  <span>Category name</span>
+                  <input type="text" name="categoryName" placeholder="e.g. Hair Care" required />
+                </label>
+                <button type="submit" class="promo-button">Add Category</button>
+              </form>
+              <div id="adminCategoryList" class="admin-product-list"></div>
+            </section>
+
+            <section class="checkout-form-card">
+              <h2>Add a new product</h2>
+              <p id="adminError" class="auth-error" hidden></p>
+              <p id="adminSuccess" class="auth-success" hidden></p>
+              <form id="adminProductForm" class="checkout-form">
+                <label class="field-group">
+                  <span>Product name</span>
+                  <input type="text" name="name" placeholder="e.g. Rose Facial Serum" required />
+                </label>
+
+                <label class="field-group">
+                  <span>Category</span>
+                  <select name="category" id="adminCategorySelect" required></select>
+                </label>
+
+                <label class="field-group">
+                  <span>Price (USD)</span>
+                  <input type="number" name="price" min="0" step="0.01" placeholder="24.00" required />
+                </label>
+
+                <label class="field-group">
+                  <span>Product picture</span>
+                  <input type="file" name="imageFile" id="adminImageFile" accept="image/*" />
+                </label>
+                <div id="adminImagePreviewWrap" hidden>
+                  <img id="adminImagePreview" alt="Preview" style="max-width:120px; border-radius:14px; margin-bottom:8px;" />
+                </div>
+
+                <label class="field-group">
+                  <span>...or image path/URL (used only if no picture is uploaded)</span>
+                  <input type="text" name="image" id="adminImageUrl" placeholder="img/Skin_Care/your-image.jpg" />
+                </label>
+
+                <label class="field-group">
+                  <span>Description</span>
+                  <textarea name="description" rows="3" placeholder="Short product description"></textarea>
+                </label>
+
+                <label class="field-group">
+                  <span>Starting stock</span>
+                  <input type="number" name="stock" min="0" step="1" placeholder="25" />
+                </label>
+
+                <button type="submit" class="promo-button">Add Product</button>
+              </form>
+            </section>
+
+            <section class="checkout-summary-card">
+              <h2>Products you've added</h2>
+              <div id="adminProductList" class="admin-product-list"></div>
+            </section>
+          </main>
+        </div>
+      </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="product.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>

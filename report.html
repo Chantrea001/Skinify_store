@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skinify - Sales Report</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell page-shell">
+      <div class="dashboard-layout">
+        <aside class="side-nav">
+          <div class="side-brand">
+            <p class="greeting">Store dashboard</p>
+            <h2 class="title small">Skinify</h2>
+          </div>
+          <nav class="side-nav-links">
+            <a href="admin.html" class="nav-item">🛠 Manage products</a>
+            <a href="report.html" class="nav-item active">📊 Sales report</a>
+            <a href="index.html" class="nav-item">🏠 Home</a>
+            <a href="all-products.html" class="nav-item">💄 Products</a>
+            <a href="skin-test.html" class="nav-item">✨ Skin Test</a>
+            <a href="favorites.html" class="nav-item">🕘 History</a>
+            <a href="cart.html" class="nav-item">🛒 Cart</a>
+            <a href="profile.html" class="nav-item">👤 Profile</a>
+          </nav>
+        </aside>
+
+        <div class="dashboard-main">
+          <header class="top-bar">
+            <div>
+              <p class="greeting">Reports</p>
+              <h1 class="title">Sales overview</h1>
+            </div>
+            <a href="all-products.html" class="view-all">View store</a>
+          </header>
+
+          <main class="report-shell">
+            <section class="report-hero">
+              <div class="report-card">
+                <h3>Today's sales</h3>
+                <div id="todaySales" class="stat-number">$0.00</div>
+              </div>
+              <div class="report-card">
+                <h3>This month's sales</h3>
+                <div id="monthSales" class="stat-number">$0.00</div>
+              </div>
+              <div class="report-card">
+                <h3>Orders today</h3>
+                <div id="todayOrders" class="stat-number">0</div>
+              </div>
+              <div class="report-card">
+                <h3>Orders this month</h3>
+                <div id="monthOrders" class="stat-number">0</div>
+              </div>
+            </section>
+
+            <section class="page-grid report-grid">
+              <div class="checkout-form-card">
+                <h2>Recent sales</h2>
+                <ul id="recentSalesList" class="report-list"></ul>
+              </div>
+              <div class="checkout-summary-card">
+                <h2>Top items</h2>
+                <ul id="topItemsList" class="report-list"></ul>
+              </div>
+            </section>
+          </main>
+        </div>
+      </div>
+    </div>
+
+    <script src="product.js"></script>
+    <script src="report.js"></script>
+  </body>
+</html>

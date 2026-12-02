@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skinify - Skin Test</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell page-shell">
+      <header class="top-bar">
+        <div>
+          <p class="greeting">Skin Test</p>
+          <h1 class="title">Find the right routine</h1>
+        </div>
+        <a href="index.html" class="view-all">Home</a>
+      </header>
+
+      <main class="page-grid">
+        <section class="detail-card skin-test-card">
+          <h2>Quick skin check</h2>
+          <form id="skinTestForm" class="skin-test-form">
+            <label class="field-group">
+              <span>How does your skin usually feel?</span>
+              <select name="skinFeeling" required>
+                <option value="">Choose one</option>
+                <option value="oily">Oily / shiny</option>
+                <option value="dry">Dry / tight</option>
+                <option value="combination">Combination</option>
+                <option value="sensitive">Sensitive / reactive</option>
+              </select>
+            </label>
+            <label class="field-group">
+              <span>What is your main concern?</span>
+              <select name="mainConcern" required>
+                <option value="">Choose one</option>
+                <option value="acne">Acne or breakouts</option>
+                <option value="hydration">Hydration</option>
+                <option value="glow">Glow and brightness</option>
+                <option value="protection">Sun protection</option>
+              </select>
+            </label>
+            <button type="submit" class="promo-button">Get Result</button>
+          </form>
+        </section>
+
+        <aside class="detail-card skin-test-result-card">
+          <h2>Your result</h2>
+          <div id="skinTestResult" class="skin-test-result">
+            <p class="empty-order">
+              Complete the test to see your recommendation.
+            </p>
+          </div>
+        </aside>
+      </main>
+
+    
+    </div>
+
+    <script src="auth.js"></script>
+
+    <script src="product.js"></script>
+    <script src="shared-nav.js"></script>
+    <script src="skin-test.js"></script>
+  </body>
+</html>

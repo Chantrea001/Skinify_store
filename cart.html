@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skinify - Cart</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell page-shell">
+      <header class="top-bar">
+        <div>
+          <p class="greeting">Cart</p>
+          <h1 class="title">Review your items</h1>
+        </div>
+        <a href="checkout.html" class="view-all">Checkout</a>
+      </header>
+
+      <main class="detail-card page-card">
+        <div class="section-header">
+          <h2>Shopping cart</h2>
+          <button id="clearCart" class="clear-order">Clear cart</button>
+        </div>
+        <div id="cartList" class="order-list"></div>
+        <div class="bill-row">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">$0.00</strong>
+        </div>
+        <div class="bill-row bill-discount-row" id="cartDiscountRow" style="display:none">
+          <span>🏷️ Body Care Discount (20%)</span>
+          <strong id="cartDiscount" class="discount-amount">-$0.00</strong>
+        </div>
+        <div class="bill-row">
+          <span>Tax (8%)</span>
+          <strong id="cartTax">$0.00</strong>
+        </div>
+        <div class="bill-row total-row">
+          <span>Total</span>
+          <strong id="cartTotal">$0.00</strong>
+        </div>
+        <a href="checkout.html" class="promo-button checkout-button"
+          >Proceed to Checkout</a
+        >
+      </main>
+
+      <
+    </div>
+
+    <script src="auth.js"></script>
+
+    <script src="product.js"></script>
+    <script src="shared-nav.js"></script>
+    <script src="cart.js"></script>
+  </body>
+</html>
